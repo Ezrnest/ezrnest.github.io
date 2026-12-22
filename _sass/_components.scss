@@ -64,25 +64,16 @@ ul.task-list input[type="checkbox"] {
     font-family: monospace;
 
     p {
-      display: inline-block;
       margin: 0;
+      overflow-wrap: anywhere;
     }
   }
-}
-
-.profile.float-right {
-  margin-left: 1rem;
-}
-
-.profile.float-left {
-  margin-right: 1rem;
 }
 
 @media (max-width: 575.98px) {
   .profile {
     float: none !important;
-    margin-left: 0;
-    margin-right: 0;
+    margin-bottom: 1rem;
 
     img {
       display: block;
@@ -95,6 +86,14 @@ ul.task-list input[type="checkbox"] {
 @media (min-width: 576px) {
   .profile {
     width: 30%;
+
+    &.float-right {
+      margin-left: 1rem;
+    }
+
+    &.float-left {
+      margin-right: 1rem;
+    }
 
     .address {
       p {

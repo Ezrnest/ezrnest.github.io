@@ -1,17 +1,17 @@
 cv:
   name: 李易诚
-  label: 紫江青年学者
+  label: 研究员（紫江青年学者）
   email: ycli@sfs.ecnu.edu.cn
   website: https://ezrnest.github.io
   address:
     city: 上海
     countryCode: CN
-  summary: 我是华东师范大学统计学院紫江青年学者，研究方向为深度学习理论与统计学习理论，关注特征学习、神经切线核理论、核方法与差分隐私。
+  summary: 我是华东师范大学统计学院研究员（紫江青年学者），研究方向为深度学习理论与统计学习理论，关注特征学习、神经切线核理论、核方法与差分隐私。
 
   sections:
     Experience:
       - company: 华东师范大学 统计学院
-        position: 紫江青年学者
+        position: 研究员（紫江青年学者）
         location: 中国上海
         start_date: 2026.7
         end_date: 至今

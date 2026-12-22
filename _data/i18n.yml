@@ -18,9 +18,20 @@ zh:
   contact_note: ycli@sfs.ecnu.edu.cn
   nav:
     home: 简介
+    research: 研究
     publications: 论文
     cv: 简历
     teaching: 教学
+  research:
+    topics: 研究方向索引
+    papers: 相关论文
+    figure: 原文图
+    play: 播放
+    pause: 暂停
+    retry: 重试
+    seek: 动画进度
+    expand: 放大查看
+    lean: Lean 4 形式化证明
   home:
     news: 消息
     latest_posts: 最新文章
@@ -73,9 +84,20 @@ en:
   contact_note: ycli@sfs.ecnu.edu.cn
   nav:
     home: About
+    research: Research
     publications: Publications
     cv: CV
     teaching: Teaching
+  research:
+    topics: Research areas
+    papers: Related papers
+    figure: Figure
+    play: Play
+    pause: Pause
+    retry: Retry
+    seek: Animation progress
+    expand: View larger
+    lean: Formalization in Lean 4
   home:
     news: News
     latest_posts: Latest posts

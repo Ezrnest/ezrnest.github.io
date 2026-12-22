@@ -1,17 +1,17 @@
 cv:
   name: Yicheng Li
-  label: Zijiang Young Scholar (Top Young Talent)
+  label: Research Professor (Zijiang Young Scholar)
   email: ycli@sfs.ecnu.edu.cn
   website: https://ezrnest.github.io
   address:
     city: Shanghai
     countryCode: CN
-  summary: I am a Zijiang Young Scholar (Top Young Talent) in the School of Statistics at East China Normal University. My research interests are deep learning theory and statistical learning theory, with a focus on feature learning, neural tangent kernels, kernel methods, and differential privacy.
+  summary: I am a Research Professor (Zijiang Young Scholar) in the School of Statistics at East China Normal University. My research interests are deep learning theory and statistical learning theory, with a focus on feature learning, neural tangent kernels, kernel methods, and differential privacy.
 
   sections:
     Experience:
       - company: East China Normal University, School of Statistics
-        position: Zijiang Young Scholar (Top Young Talent)
+        position: Research Professor (Zijiang Young Scholar)
         location: Shanghai, China
         start_date: 2026.7
         end_date: Present

@@ -1,0 +1,159 @@
+- id: privacy
+  zh:
+    short: 差分隐私
+    title: 差分隐私
+    question: 保护个人隐私会损失多少估计精度？
+    summary: |
+      对于纯差分隐私、近似差分隐私和零集中差分隐私（zCDP），我们研究局部渐近极小极大风险的精确常数，并构造达到相应下界的估计量。在 zCDP 下，即使隐私预算相同，改变损失函数也可能改变最优的统计量。
+
+      我们还研究多轮交互的联邦协议能保留多少 Fisher 信息，以及如何在隐私约束下自适应地估计高维协方差矩阵。
+    alt: 左图为 zCDP 下的信息区域，右图中紫色和橙色的最优点位于同一边界的不同位置。
+    caption: 右图中，两种损失对两个坐标赋予不同的权重，因而选出了不同的最优信息矩阵。
+    lean: 涵盖差分隐私与 zCDP 下的效率界及其可达性，以及联邦估计中的 van Trees 下界。
+  en:
+    short: Differential privacy
+    title: Differential Privacy
+    question: How much statistical accuracy do we lose by protecting each individual record?
+    summary: |
+      We characterize exact local asymptotic minimax constants under pure and approximate differential privacy and zero-concentrated differential privacy (zCDP). We construct estimators that attain these bounds. Under zCDP, the optimal statistic can change with the loss even at a fixed privacy budget.
+
+      We also study how much Fisher information survives repeated rounds of private federated communication and how to estimate high-dimensional covariance matrices adaptively under privacy constraints.
+    alt: The zCDP information region on the left and two distinct optima on its boundary on the right.
+    caption: The two losses weight the coordinates differently, selecting different optimal information matrices on the same boundary.
+    lean: formalizes efficiency bounds and estimators that attain them under DP and zCDP, along with van Trees lower bounds for federated estimation.
+  figure:
+    image: /assets/img/research/zcdp-information.png
+    width: 1432
+    height: 624
+    source: https://arxiv.org/pdf/2609.16895v1#page=8
+    number: 1
+  papers:
+    - cai2026_EfficiencyUnderDP
+    - cai2026_ExactAsymptotic
+    - cai2026_VanTrees
+    - cai2026_MinimaxAdaptiveCovariance
+  lean:
+    name: FormalDP
+    url: https://github.com/Ezrnest/FormalDP
+    links:
+      - zh: 定理对照表
+        en: Theorem map
+        url: https://github.com/Ezrnest/FormalDP/blob/main/notes/theorem-map.md
+      - zh: 证明依赖图使用指南
+        en: Proof explorer guide
+        url: https://github.com/Ezrnest/FormalDP/blob/main/tools/proof-graph/README.md
+      - zh: 公理审计
+        en: Axiom report
+        url: https://github.com/Ezrnest/FormalDP/blob/main/notes/axiom-audit.txt
+
+- id: kernels
+  zh:
+    short: 核方法
+    title: 核方法与统计学习理论
+    question: 能否用一个简单的高斯序列模型，精确刻画核回归的预测风险？
+    summary: |
+      核回归在随机核矩阵的特征空间中运算。我们给出条件，说明何时可以在总体特征基下对每个坐标分别做收缩，得到渐近等价的预测风险。这样就能看出核谱、目标函数、噪声与正则化如何共同决定学习曲线。
+
+      我们也研究核岭回归的饱和效应、高维核方法的最优速率，以及如何设计达到精确极小极大常数的谱算法。
+    alt: 左图中四种核算法的风险随样本量下降，右图中核风险与序列风险之比趋近于 1。
+    caption: 左图的点表示模拟得到的平均条件风险，曲线表示序列模型的风险。右图显示两者之比随样本量增大而趋近于 1。
+    lean: 涵盖条件风险与期望风险的等价性、Pinsker 常数及高维球面核的应用。
+  en:
+    short: Kernel methods
+    title: Kernel Methods and Statistical Learning Theory
+    question: Can a simple Gaussian sequence model capture the prediction risk of kernel regression?
+    summary: |
+      Kernel regression operates in the eigenspaces of a random kernel matrix. We give conditions under which shrinking each coordinate in the population eigenbasis yields asymptotically equivalent risk. This comparison reveals how the spectrum, target function, noise, and regularization jointly determine learning curves.
+
+      We also study saturation in kernel ridge regression, optimal rates in high dimensions, and spectral estimators that attain sharp minimax constants.
+    alt: Risks for four kernel algorithms decrease with sample size, while the ratios of kernel to sequence risk approach one.
+    caption: The points show mean conditional risks in simulations and the curves show sequence risks. Their ratios approach one as the sample size grows.
+    lean: covers conditional and expected risk equivalence, Pinsker constants, and applications to high-dimensional spherical kernels.
+  figure:
+    image: /assets/img/research/kernel-risk.png
+    width: 1572
+    height: 748
+    source: https://arxiv.org/pdf/2609.08817v2#page=22
+    number: 2
+  papers:
+    - li2026_RiskEquivalence
+    - li2024_GeneralizationError
+    - lu2023_OptimalRate
+    - li2023_SaturationEffect
+  lean:
+    name: KSeqProof
+    url: https://github.com/Ezrnest/kernel-risk-equivalence-lean
+    links:
+      - zh: 主要定理
+        en: Main theorems
+        url: https://github.com/Ezrnest/kernel-risk-equivalence-lean#main-results
+      - zh: 核方法基础库
+        en: Kernel foundations
+        url: https://github.com/Ezrnest/kernel-risk-equivalence-lean#reusable-foundations
+      - zh: 证明审计
+        en: Proof audit
+        url: https://github.com/Ezrnest/kernel-risk-equivalence-lean#proof-audit
+
+- id: features
+  zh:
+    short: 特征学习
+    title: 特征学习与深度学习理论
+    question: 当初始特征与目标函数不匹配时，训练能否学到更合适的特征？
+    summary: |
+      神经切线核理论为理解神经网络提供了一个固定特征的参照。为了研究特征本身如何变化，我们先研究过参数化的序列模型，再将分析推广到再生核希尔伯特空间中的对角自适应模型。
+
+      在这个模型中，梯度下降同时学习核的特征值和输出系数。即使特征函数固定，调整各个方向的权重也能改善模型对信号结构的适应性。
+    alt: 对角过参数化序列模型的训练过程。蓝线从灰色虚线所示的初始权重出发，逐渐在信号坐标附近形成尖峰。
+    caption: 在这个序列模型中，蓝线表示学到的特征权重，黑叉标出缩放后的信号。随着训练推进，蓝线先在部分信号位置形成尖峰，随后其他位置也出现了较高的峰。
+  en:
+    short: Feature learning
+    title: Feature Learning and Deep Learning Theory
+    question: How does a model learn useful features when its initial representation is poorly aligned with the target?
+    summary: |
+      Neural tangent kernel theory gives us a fixed-feature baseline for understanding neural networks. To study how features change during training, we start with overparameterized sequence models and then study a diagonal adaptive model in a reproducing kernel Hilbert space.
+
+      In this model, gradient descent learns the kernel eigenvalues together with the output coefficients. Even with fixed eigenfunctions, changing their weights can help the model adapt to the structure of the signal.
+    alt: In a diagonally overparameterized sequence model, the blue curve starts at the dashed gray baseline and develops peaks near signal coordinates during training.
+    caption: In this sequence model, the blue curve shows learned feature weights and the black crosses mark the scaled signal. Peaks first emerge at some signal coordinates. Later, large peaks also appear elsewhere.
+  figure:
+    video: /assets/video/feature-learning.mp4
+    image: /assets/img/research/feature-learning.png
+    width: 1080
+    height: 800
+  papers:
+    - li2026_StatisticalUnderstanding
+    - li2025_SeveralSupporting
+    - li2025_DiagonalOverparameterization
+    - li2024_ImprovingAdaptivity
+
+- id: functional
+  zh:
+    short: 函数型数据分析
+    title: 函数型数据分析与非参数统计
+    question: 观测带有噪声时，增加曲线条数和加密每条曲线的采样分别能带来多少收益？
+    summary: |
+      在函数型线性回归中，我们刻画预测风险如何随曲线条数和每条曲线的观测点数变化。当所有曲线共用一套网格时，即便曲线条数很多，网格间距仍可能限制预测精度。
+
+      我们还研究采样设计对协方差函数估计的影响，并用张量积核岭回归分析均值、协方差与高阶矩函数的估计误差。
+    alt: 三幅相图以曲线条数和每条曲线的采样点数为横纵轴，色块表示不同平滑性条件下主导风险的误差项。
+    caption: 在共用网格上，沿纵轴向上表示每条曲线的采样点数增加。进入黄色区域后，最优预测速率与完整观测时相同。
+  en:
+    short: Functional data
+    title: Functional Data Analysis and Nonparametric Statistics
+    question: When curves are observed at noisy points, how much do we gain by collecting more curves or sampling each curve more densely?
+    summary: |
+      In functional linear regression, we characterize prediction risk as a function of both the number of curves and the number of observations per curve. When all curves share a grid, its spacing can limit prediction accuracy even with many curves.
+
+      We also study how sampling design affects covariance estimation and use tensor-product kernel ridge regression to analyze the estimation of means, covariances, and higher moments.
+    alt: Three phase diagrams plot sampling density against the number of curves, with colors indicating the dominant error term under different smoothness conditions.
+    caption: With a common grid, moving upward increases the number of observations per curve. In the yellow region, the optimal prediction rate matches that for fully observed curves.
+  figure:
+    image: /assets/img/research/functional-design.png
+    width: 1552
+    height: 500
+    source: https://arxiv.org/pdf/2607.09350v1#page=15
+    number: 1
+  papers:
+    - cai2026_CovarianceFunction
+    - ding2026_ExactGeneralization
+    - cai2026_CostDiscretization

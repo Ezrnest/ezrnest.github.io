@@ -8,6 +8,7 @@ _site
 .sass-cache
 .tweet-cache
 .venv
+.wbapp_*.genie
 .workbuddy/
 assets/libs/
 assets/rendercv/rendercv_output/*.typ

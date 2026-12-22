@@ -16,18 +16,27 @@ profile:
   image_circular: false
   more_info: >
     <p>李易诚 | Yicheng Li</p>
-    <p>华东师范大学统计学院 紫江青年学者</p>
+    <p>研究员（紫江青年学者）</p>
+    <p>华东师范大学统计学院</p>
     <p><a href="mailto:ycli@sfs.ecnu.edu.cn">ycli@sfs.ecnu.edu.cn</a></p>
-    <p><a href="https://scholar.google.com/citations?user=UdZsI8QAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
+    <p><a href="https://scholar.google.com/citations?user=UdZsI8QAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://github.com/Ezrnest" target="_blank" rel="noopener noreferrer">GitHub</a></p>
 
 selected_papers: true
 selected_papers_keys:
+  - li2026_RiskEquivalence
   - cai2026_ExactAsymptotic
-  - cai2026_TransferLearningCovariance
   - li2025_DiagonalOverparameterization
-  - li2024_GeneralizationError
+  - li2024_EigenvalueDecay
   - li2023_SaturationEffect
 extra_sections:
+  - title: 任职经历
+    content: |
+      - `2026.7 至今`：研究员（紫江青年学者），华东师范大学统计学院。
+  - title: 教育背景
+    content: |
+      - `2022–2026.6`：统计学博士，清华大学统计与数据科学系，导师为林乾；博士学位论文（清华大学优秀博士学位论文）：[理解神经网络的泛化能力：从神经切线核到自适应特征](/assets/pdf/Thesis_LiYicheng.pdf)。
+      - `2025.6–2025.12`：访问学生，宾夕法尼亚大学沃顿商学院统计系，合作导师为 Tony Cai 教授。
+      - `2018–2022`：理学学士，清华大学数学科学系，数学与应用数学专业；辅修数据科学；获清华大学优秀毕业生。
   - title: 杂项
     content: |
       - 清华大学学生好读书协会会长（2022-2023年度）、副会长（2023-2025年度）。
@@ -44,18 +53,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-我是李易诚，现任华东师范大学统计学院紫江青年学者。我博士毕业于清华大学统计与数据科学系，导师为林乾教授；本科毕业于清华大学数学科学系。
+我是李易诚，现任华东师范大学统计学院研究员（紫江青年学者）。我博士毕业于清华大学统计与数据科学系，导师为林乾教授；本科毕业于清华大学数学科学系。
 
-我主要的研究方向为深度学习理论和统计学习理论，尤其关注特征学习、神经切线核理论、核方法、差分隐私等。我的[Google Scholar 页面](https://scholar.google.com/citations?user=UdZsI8QAAAAJ&hl=en)。
+我的研究方向主要为统计学习理论、差分隐私和深度学习理论。我关注统计估计与学习算法的精确性能刻画、最优性及自适应性。
+
+近期的研究包括差分隐私下的精确渐近效率、核方法与高斯序列模型的风险等价性，以及神经网络中的特征学习机制。
+
+[研究方向](/research/) · [全部论文](/publications/)
 
 如果您对于我的研究感兴趣，欢迎通过[邮箱](mailto:ycli@sfs.ecnu.edu.cn)与我联系。
-
-## 任职经历
-
-- `2026.7 至今`：紫江青年学者，华东师范大学统计学院。
-
-## 教育背景
-
-- `2022–2026.6`：统计学博士，清华大学统计与数据科学系，导师为林乾；博士学位论文（清华大学优秀博士学位论文）：[理解神经网络的泛化能力：从神经切线核到自适应特征](/assets/pdf/Thesis_LiYicheng.pdf)。
-- `2025.6–2025.12`：访问学生，宾夕法尼亚大学沃顿商学院统计系，合作导师为 Tony Cai 教授。
-- `2018–2022`：理学学士，清华大学数学科学系，数学与应用数学专业；辅修数据科学；获清华大学优秀毕业生。

@@ -2,7 +2,7 @@
 layout: page
 permalink: /en/publications/
 title: Publications
-description: Selected papers and preprints.
+description: Publications and preprints.
 lang: en
 nav: true
 nav_order: 2

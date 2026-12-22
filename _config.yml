@@ -10,11 +10,11 @@ last_name: Li
 contact_note: >
   School of Statistics, East China Normal University. Email: ycli@sfs.ecnu.edu.cn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic homepage of Yicheng Li, Zijiang Young Scholar (Top Young Talent) at East China Normal University.
+  Academic homepage of Yicheng Li, Research Professor (Zijiang Young Scholar) at East China Normal University.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Yicheng Li, Li Yicheng, East China Normal University, Zijiang Young Scholar, statistics, machine learning theory, kernel methods
+keywords: Yicheng Li, Li Yicheng, East China Normal University, Research Professor, Zijiang Young Scholar, statistics, machine learning theory, kernel methods
 lang: zh # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -328,10 +328,14 @@ filtered_bibtex_keywords:
     hal,
     html,
     inspirehep_id,
+    lean,
     pdf,
     pmid,
     poster,
     preview,
+    revised,
+    revision,
+    revision_title,
     selected,
     slides,
     supp,
