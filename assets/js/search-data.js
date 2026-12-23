@@ -9,7 +9,21 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-论文",
+  },{id: "nav-研究方向",
+          title: "研究方向",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/en/research/";
+          },
+        },{id: "nav-论文",
           title: "论文",
           description: "论文与预印本列表。",
           section: "Navigation",
@@ -18,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Selected papers and preprints.",
+          description: "Publications and preprints.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/en/publications/";
